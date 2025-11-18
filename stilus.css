@@ -122,6 +122,29 @@ li:hover{
     background-color: rgba(211, 211, 211, 0.346);
 }
 
+table tr:nth-child(even){
+    background-color: gray;
+}
+
+table, tr, td{
+    border: 1px gray solid;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+table *{
+    font-size: 120%;
+}
+
+table{
+    margin: 10px;
+}
+
+@media only screen and (min-width: 700px){
+    main{
+        grid-template-columns: 1fr;
+    }
+}
 /*a:visited{*/
     /*Már rákattintottak*/
     /*color: red;
